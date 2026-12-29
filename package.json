@@ -1,8 +1,8 @@
 {
   "private": true,
   "scripts": {
-    "dev": "vite",
-    "build": "vite build"
+    "dev": "node initiate && vite",
+    "build": "node initiate && vite build"
   },
   "devDependencies": {
     "axios": "^1.1.2",
